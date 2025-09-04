@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema Technical Institute STEM Club Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://imgur.com/0ReRrW7');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 50%;
+            opacity: 0.1;
+            z-index: -1;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .flow-step {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            background-color: white;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            min-height: 80px;
+            flex-grow: 1;
+        }
+        .flow-arrow {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #365C7D;
+            margin: 0 1rem;
+        }
+        .profile-image {
+            width: 128px;
+            height: 128px;
+            border-radius: 9999px;
+            object-fit: cover;
+            object-position: center;
+        }
+    </style>
+</head>
+<body class="text-[#003F5C]">
+    <header class="bg-[#003F5C] text-white text-center py-12 px-4">
+        <h1 class="text-4xl md:text-6xl font-black uppercase tracking-wider">Tema Technical Institute</h1>
+        <h2 class="text-2xl md:text-4xl font-bold mt-2">STEM Club Showcase</h2>
+        <p class="max-w-3xl mx-auto mt-4 text-lg">Exploring the pillars, projects, and progress that define our community of innovators. We are dedicated to creating a safe, respectful, and productive environment for all members.</p>
+    </header>
+
+    <section id="vision-mission" class="bg-white rounded-lg shadow-lg p-6 md:p-8 mt-[-3rem] relative z-10 mx-4 md:mx-auto max-w-5xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+            <div>
+                <h3 class="text-2xl font-bold mb-2 text-[#003F5C]">Our Vision</h3>
+                <p class="text-gray-600">To be the premier technical institute STEM club in Ghana, fostering a generation of critical thinkers, problem-solvers, and innovators who apply their skills to solve local and global challenges.</p>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold mb-2 text-[#003F5C]">Our Mission</h3>
+                <p class="text-gray-600">To provide a dynamic, hands-on learning environment where members can explore diverse STEM fields, collaborate on real-world projects, and develop the technical and professional skills necessary for future success.</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto p-4 md:p-8 mt-8">
+        <section id="values" class="mb-12">
+            <h3 class="text-3xl font-bold text-center mb-2">Our Core Values</h3>
+            <p class="text-center max-w-2xl mx-auto mb-8 text-gray-600">Our Code of Conduct is built on four key pillars that guide every project, meeting, and interaction within the club.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center transition-transform transform hover:scale-105">
+                    <div class="text-5xl mb-4">??</div>
+                    <h4 class="text-xl font-bold text-[#365C7D] mb-2">Respect & Inclusivity</h4>
+                    <p class="text-gray-600">We champion diversity and ensure every member's voice is heard and valued in a welcoming environment.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center transition-transform transform hover:scale-105">
+                    <div class="text-5xl mb-4">???</div>
+                    <h4 class="text-xl font-bold text-[#365C7D] mb-2">Safety First</h4>
+                    <p class="text-gray-600">We prioritize safety by following all instructions and using equipment responsibly at all times.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center transition-transform transform hover:scale-105">
+                    <div class="text-5xl mb-4">??</div>
+                    <h4 class="text-xl font-bold text-[#365C7D] mb-2">Participation & Teamwork</h4>
+                    <p class="text-gray-600">Active engagement and constructive collaboration are the engines of our success and innovation.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6 text-center transition-transform transform hover:scale-105">
+                    <div class="text-5xl mb-4">??</div>
+                    <h4 class="text-xl font-bold text-[#365C7D] mb-2">Academic Integrity</h4>
+                    <p class="text-gray-600">We commit to honesty and originality in all our work, learning from challenges and celebrating genuine achievement.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
+            <div class="md:col-span-3 bg-white rounded-lg shadow-lg p-6">
+                <h3 class="text-2xl font-bold text-center mb-4">Club Growth and Engagement</h3>
+                 <p class="text-center max-w-xl mx-auto mb-4 text-gray-600">Our club has seen consistent growth, reflecting a strong and growing interest in STEM fields at our institute. This chart tracks our membership count over the past four academic semesters.</p>
+                <div class="chart-container">
+                    <canvas id="memberGrowthChart"></canvas>
+                </div>
+            </div>
+            <div class="md:col-span-2 bg-white rounded-lg shadow-lg p-6 flex flex-col justify-center items-center">
+                 <h3 class="text-2xl font-bold text-center mb-4">Club Diversity Snapshot</h3>
+                 <p class="text-center max-w-md mx-auto mb-4 text-gray-600">We are proud of our diverse membership, believing that different perspectives fuel creativity. Here's our current gender distribution.</p>
+                <div class="chart-container h-64 md:h-80">
+                    <canvas id="diversityDonutChart"></canvas>
+                </div>
+                 <div class="text-center mt-4">
+                    <h4 class="text-5xl font-black text-[#003F5C]">60</h4>
+                    <p class="text-gray-600 font-semibold">Total Active Members</p>
+                </div>
+            </div>
+        </div>
+
+        <section id="pioneer-members" class="mb-12 bg-white rounded-lg shadow-lg p-6 md:p-8">
+            <h3 class="text-3xl font-bold text-center mb-2">Pioneer Members</h3>
+            <p class="text-center max-w-2xl mx-auto mb-8 text-gray-600">Meet the founding members who laid the groundwork for our club's success and vision.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flex flex-col items-center text-center p-4">
+                    <img src="https://i.imgur.com/rTYq0Hj.jpg" alt="Jeremiah Mawutor Agar" class="profile-image mb-4 rounded-full">
+                    <h4 class="text-xl font-bold text-[#003F5C]">Jeremiah Mawutor Agar</h4>
+                    <p class="text-md text-[#365C7D] font-semibold">Developer</p>
+                    <p class="text-gray-600 mt-2">Jeremiah is a passionate developer who has been instrumental in building the club's digital presence and creating innovative tools to help members explore STEM.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-4">
+                    <img src="https://i.imgur.com/H6J3GfX.jpg" alt="Emmanuel Kwame Boamah" class="profile-image mb-4 rounded-full">
+                    <h4 class="text-xl font-bold text-[#003F5C]">Emmanuel Kwame Boamah</h4>
+                    <p class="text-md text-[#365C7D] font-semibold">Pioneer Member</p>
+                    <p class="text-gray-600 mt-2">Emmanuel has been a driving force behind the club's early projects, bringing a strong foundation in robotics and a collaborative spirit to the team.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-4">
+                    <img src="https://i.imgur.com/0j4WC98.jpg" alt="Gabby Adi Buenor" class="profile-image mb-4 rounded-full">
+                    <h4 class="text-xl font-bold text-[#003F5C]">Gabby Adi Buenor</h4>
+                    <p class="text-md text-[#365C7D] font-semibold">Pioneer Member</p>
+                    <p class="text-gray-600 mt-2">Gabby's dedication to academic integrity and his leadership in engineering design have been vital in shaping the club's core values and project methodology.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="mb-12 bg-white rounded-lg shadow-lg p-6 md:p-8">
+            <h3 class="text-3xl font-bold text-center mb-2">What We Build & Learn</h3>
+            <p class="text-center max-w-2xl mx-auto mb-8 text-gray-600">Our projects are diverse, offering members hands-on experience in various cutting-edge STEM disciplines. This chart shows the distribution of our projects completed last year.</p>
+            <div class="chart-container">
+                <canvas id="projectDistributionChart"></canvas>
+            </div>
+        </section>
+
+        <section id="interactive-tools" class="mb-12">
+            <h3 class="text-3xl font-bold text-center mb-2">Interactive STEM Tools ?</h3>
+            <p class="text-center max-w-2xl mx-auto mb-8 text-gray-600">Explore new project ideas and get a safety checklist for your project. Our tools are built using the Gemini API and JavaScript.</p>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Project Idea Generator -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-[#365C7D] mb-4">Generate a Project Idea ?</h4>
+                    <p class="text-gray-600 mb-4">Click the button below to get a unique and exciting STEM project idea, complete with a description and a list of materials.</p>
+                    <button id="generateProjectBtn" class="bg-[#365C7D] text-white py-2 px-4 rounded-full font-semibold hover:bg-opacity-90 transition-colors">
+                        Get a New Idea ?
+                    </button>
+                    <div id="projectOutput" class="mt-6 p-4 bg-gray-100 rounded-lg hidden">
+                        <div id="projectSpinner" class="hidden text-center">
+                            <div class="spinner border-t-4 border-b-4 border-blue-500 rounded-full w-8 h-8 mx-auto animate-spin"></div>
+                            <p class="mt-2 text-gray-600">Generating idea...</p>
+                        </div>
+                        <div id="projectContent"></div>
+                    </div>
+                </div>
+
+                <!-- Safety Checklist Generator -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h4 class="text-xl font-bold text-[#365C7D] mb-4">Generate a Safety Checklist ?</h4>
+                    <p class="text-gray-600 mb-4">Enter a project name and get a customized safety checklist to ensure you're working responsibly and safely.</p>
+                    <div class="flex flex-col md:flex-row gap-2">
+                        <input type="text" id="projectInput" placeholder="e.g., Building a drone" class="flex-1 p-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#365C7D]">
+                        <button id="generateSafetyBtn" class="bg-[#A49CBF] text-white py-2 px-4 rounded-full font-semibold hover:bg-opacity-90 transition-colors">
+                            Get Checklist ?
+                        </button>
+                    </div>
+                    <div id="safetyOutput" class="mt-6 p-4 bg-gray-100 rounded-lg hidden">
+                        <div id="safetySpinner" class="hidden text-center">
+                            <div class="spinner border-t-4 border-b-4 border-purple-500 rounded-full w-8 h-8 mx-auto animate-spin"></div>
+                            <p class="mt-2 text-gray-600">Generating checklist...</p>
+                        </div>
+                        <div id="safetyContent"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Temperature Converter Section -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mt-8">
+                <h4 class="text-xl font-bold text-[#365C7D] mb-4">Temperature Converter ???</h4>
+                <p class="text-gray-600 mb-4">Convert temperatures between Celsius, Fahrenheit, and Kelvin in real-time. Just type a value into any of the fields below.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label for="celsius" class="block text-sm font-medium text-gray-700">Celsius ($^\circ$C)</label>
+                        <input type="number" id="celsius" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[#365C7D] focus:ring-[#365C7D]">
+                    </div>
+                    <div>
+                        <label for="fahrenheit" class="block text-sm font-medium text-gray-700">Fahrenheit ($^\circ$F)</label>
+                        <input type="number" id="fahrenheit" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[#365C7D] focus:ring-[#365C7D]">
+                    </div>
+                    <div>
+                        <label for="kelvin" class="block text-sm font-medium text-gray-700">Kelvin (K)</label>
+                        <input type="number" id="kelvin" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[#365C7D] focus:ring-[#365C7D]">
+                    </div>
+                </div>
+            </div>
+
+            <!-- New Currency Converter Section -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mt-8">
+                <h4 class="text-xl font-bold text-[#365C7D] mb-4">Currency Converter ??</h4>
+                <p class="text-gray-600 mb-4">Convert between Ghanaian Cedis, US Dollars, and British Pounds using up-to-date exchange rates.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label for="cedis" class="block text-sm font-medium text-gray-700">Ghanaian Cedis (GHS)</label>
+                        <input type="number" id="cedis" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[#365C7D] focus:ring-[#365C7D]">
+                    </div>
+                    <div>
+                        <label for="usd" class="block text-sm font-medium text-gray-700">US Dollars (USD)</label>
+                        <input type="number" id="usd" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[#365C7D] focus:ring-[#365C7D]">
+                    </div>
+                    <div>
+                        <label for="pounds" class="block text-sm font-medium text-gray-700">British Pounds (GBP)</label>
+                        <input type="number" id="pounds" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-[#365C7D] focus:ring-[#365C7D]">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="member-journey" class="mb-12">
+            <h3 class="text-3xl font-bold text-center mb-2">The Path of a STEM Club Member</h3>
+            <p class="text-center max-w-2xl mx-auto mb-8 text-gray-600">Joining our club is the first step on an exciting journey of learning, collaboration, and creation. Here’s a typical path a member takes from induction to project completion.</p>
+            <div class="flex flex-col md:flex-row items-stretch justify-center space-y-4 md:space-y-0 md:space-x-4">
+                <div class="flow-step">1. Join & Orient</div>
+                <div class="flow-arrow hidden md:block">&rarr;</div>
+                <div class="flow-step">2. Choose a Project Track</div>
+                <div class="flow-arrow hidden md:block">&rarr;</div>
+                <div class="flow-step">3. Collaborate with a Team</div>
+                <div class="flow-arrow hidden md:block">&rarr;</div>
+                <div class="flow-step">4. Build, Test & Iterate</div>
+                 <div class="flow-arrow hidden md:block">&rarr;</div>
+                <div class="flow-step">5. Showcase at Demo Day</div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="bg-[#003F5C] text-white text-center py-8 px-4 mt-12">
+        <h3 class="text-3xl font-bold">Ready to Innovate?</h3>
+        <p class="mt-2">Join the Tema Technical Institute STEM Club today and start your journey!</p>
+        <p class="mt-4 text-sm opacity-80">Under the guidance of our patron, <span class="font-bold">Fredrick Frimpong</span>.</p>
+    </footer>
+
+    <!-- Modal for displaying messages instead of alert() -->
+    <div id="messageModal" class="fixed inset-0 bg-gray-600 bg-opacity-50 flex items-center justify-center hidden">
+        <div class="bg-white rounded-lg shadow-xl p-6 m-4 max-w-sm w-full text-center">
+            <h4 id="modalTitle" class="text-xl font-bold mb-2 text-[#003F5C]"></h4>
+            <p id="modalMessage" class="text-gray-700 mb-4"></p>
+            <button id="modalCloseBtn" class="bg-[#003F5C] text-white py-2 px-4 rounded-full">Close</button>
+        </div>
+    </div>
+
+    <script>
+        const brilliantBlues = ['#003F5C', '#365C7D', '#6B7B9E', '#A49CBF', '#E2BBE2'];
+        const primaryColor = '#003F5C';
+        const gridColor = 'rgba(0, 63, 92, 0.1)';
+
+        const processLabel = (label) => {
+            if (label.length <= 16) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).trim().length > 16) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine = (currentLine + ' ' + word).trim();
+                }
+            }
+            if (currentLine) lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            return Array.isArray(label) ? label.join(' ') : label;
+        };
+        
+        const commonOptions = {
+            maintainAspectRatio: false,
+            responsive: true,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: primaryColor,
+                        font: {
+                            weight: 'bold'
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: { color: primaryColor },
+                    grid: { color: gridColor }
+                },
+                x: {
+                    ticks: { color: primaryColor },
+                    grid: { color: gridColor }
+                }
+            }
+        };
+
+        const memberGrowthCtx = document.getElementById('memberGrowthChart').getContext('2d');
+        new Chart(memberGrowthCtx, {
+            type: 'line',
+            data: {
+                labels: ['Fall 2023', 'Spring 2024', 'Fall 2024', 'Spring 2025'],
+                datasets: [{
+                    label: 'Total Members',
+                    data: [25, 40, 50, 60],
+                    borderColor: brilliantBlues[1],
+                    backgroundColor: brilliantBlues[1] + '33',
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: commonOptions
+        });
+
+        const diversityDonutCtx = document.getElementById('diversityDonutChart').getContext('2d');
+        new Chart(diversityDonutCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Male', 'Female'],
+                datasets: [{
+                    label: 'Gender Distribution',
+                    data: [55, 45],
+                    backgroundColor: [brilliantBlues[1], brilliantBlues[3]],
+                    borderColor: '#ffffff',
+                    borderWidth: 4
+                }]
+            },
+            options: {
+                 maintainAspectRatio: false,
+                 responsive: true,
+                 plugins: {
+                    legend: { position: 'bottom', labels: { color: primaryColor, font: { weight: 'bold' }}},
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                 }
+            }
+        });
+
+        const projectDistributionCtx = document.getElementById('projectDistributionChart').getContext('2d');
+        const rawLabels = ['Software Development', 'Robotics & Automation', 'Engineering Design', 'Data Science'];
+        const processedLabels = rawLabels.map(processLabel);
+        new Chart(projectDistributionCtx, {
+            type: 'bar',
+            data: {
+                labels: processedLabels,
+                datasets: [{
+                    label: 'Projects Completed',
+                    data: [12, 8, 6, 4],
+                    backgroundColor: brilliantBlues.slice(0, 4),
+                    borderRadius: 4
+                }]
+            },
+             options: {
+                 ...commonOptions,
+                 plugins: {
+                     legend: { display: false },
+                     tooltip: { callbacks: { title: tooltipTitleCallback } }
+                 },
+                 indexAxis: 'y'
+             }
+        });
+
+        const showMessage = (title, message) => {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalMessage').textContent = message;
+            document.getElementById('messageModal').classList.remove('hidden');
+        };
+
+        document.getElementById('modalCloseBtn').addEventListener('click', () => {
+            document.getElementById('messageModal').classList.add('hidden');
+        });
+
+        const generateProjectBtn = document.getElementById('generateProjectBtn');
+        const projectOutput = document.getElementById('projectOutput');
+        const projectSpinner = document.getElementById('projectSpinner');
+        const projectContent = document.getElementById('projectContent');
+
+        generateProjectBtn.addEventListener('click', async () => {
+            projectOutput.classList.remove('hidden');
+            projectSpinner.classList.remove('hidden');
+            projectContent.innerHTML = '';
+            
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: "Generate a creative STEM project idea. Provide a title, a short, engaging description, and a list of 5-8 required materials. Ensure the output is a single, valid JSON object." }] }],
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: {
+                        type: "OBJECT",
+                        properties: {
+                            "title": { "type": "STRING" },
+                            "description": { "type": "STRING" },
+                            "materials": {
+                                "type": "ARRAY",
+                                "items": { "type": "STRING" }
+                            }
+                        }
+                    }
+                }
+            };
+            
+            try {
+                let response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.error.message || `HTTP error! status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                const jsonText = result.candidates[0].content.parts[0].text;
+                const project = JSON.parse(jsonText);
+                
+                let html = `<h5 class="text-lg font-bold text-[#003F5C]">${project.title}</h5>`;
+                html += `<p class="text-gray-700 mt-2">${project.description}</p>`;
+                html += `<h6 class="text-md font-semibold text-[#365C7D] mt-4">Materials Needed:</h6>`;
+                html += `<ul class="list-disc list-inside text-gray-700">`;
+                project.materials.forEach(material => {
+                    html += `<li>${material}</li>`;
+                });
+                html += `</ul>`;
+
+                projectContent.innerHTML = html;
+            } catch (error) {
+                console.error('Error generating project idea:', error);
+                showMessage("Generation Error", "Failed to generate a project idea. Please try again later.");
+            } finally {
+                projectSpinner.classList.add('hidden');
+            }
+        });
+
+        const generateSafetyBtn = document.getElementById('generateSafetyBtn');
+        const projectInput = document.getElementById('projectInput');
+        const safetyOutput = document.getElementById('safetyOutput');
+        const safetySpinner = document.getElementById('safetySpinner');
+        const safetyContent = document.getElementById('safetyContent');
+
+        generateSafetyBtn.addEventListener('click', async () => {
+            const projectName = projectInput.value.trim();
+            if (!projectName) {
+                showMessage("Input Required", "Please enter a project name to generate a safety checklist.");
+                return;
+            }
+
+            safetyOutput.classList.remove('hidden');
+            safetySpinner.classList.remove('hidden');
+            safetyContent.innerHTML = '';
+
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: `Generate a detailed safety checklist for a STEM project about "${projectName}". Provide a title and a list of 5-10 key safety precautions. Ensure the output is a single, valid JSON object.` }] }],
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: {
+                        type: "OBJECT",
+                        properties: {
+                            "title": { "type": "STRING" },
+                            "precautions": {
+                                "type": "ARRAY",
+                                "items": { "type": "STRING" }
+                            }
+                        }
+                    }
+                }
+            };
+            
+            try {
+                let response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.error.message || `HTTP error! status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                const jsonText = result.candidates[0].content.parts[0].text;
+                if (!jsonText) {
+                    throw new Error('API response was empty.');
+                }
+                const checklist = JSON.parse(jsonText);
+
+                let html = `<h5 class="text-lg font-bold text-[#003F5C]">${checklist.title}</h5>`;
+                html += `<ul class="list-disc list-inside text-gray-700 mt-2">`;
+                checklist.precautions.forEach(precaution => {
+                    html += `<li>${precaution}</li>`;
+                });
+                html += `</ul>`;
+
+                safetyContent.innerHTML = html;
+            } catch (error) {
+                console.error('Error generating safety checklist:', error);
+                showMessage("Generation Error", "Failed to generate a safety checklist. Please try again later.");
+            } finally {
+                safetySpinner.classList.add('hidden');
+            }
+        });
+
+        // --- Temperature Converter Logic ---
+        const celsiusInput = document.getElementById('celsius');
+        const fahrenheitInput = document.getElementById('fahrenheit');
+        const kelvinInput = document.getElementById('kelvin');
+
+        // Function to convert Celsius to Fahrenheit and Kelvin
+        const convertFromCelsius = (celsius) => {
+            const c = parseFloat(celsius);
+            if (!isNaN(c)) {
+                fahrenheitInput.value = ((c * 9/5) + 32).toFixed(2);
+                kelvinInput.value = (c + 273.15).toFixed(2);
+            } else {
+                fahrenheitInput.value = '';
+                kelvinInput.value = '';
+            }
+        };
+
+        // Function to convert Fahrenheit to Celsius and Kelvin
+        const convertFromFahrenheit = (fahrenheit) => {
+            const f = parseFloat(fahrenheit);
+            if (!isNaN(f)) {
+                celsiusInput.value = ((f - 32) * 5/9).toFixed(2);
+                kelvinInput.value = (((f - 32) * 5/9) + 273.15).toFixed(2);
+            } else {
+                celsiusInput.value = '';
+                kelvinInput.value = '';
+            }
+        };
+
+        // Function to convert Kelvin to Celsius and Fahrenheit
+        const convertFromKelvin = (kelvin) => {
+            const k = parseFloat(kelvin);
+            if (!isNaN(k)) {
+                celsiusInput.value = (k - 273.15).toFixed(2);
+                fahrenheitInput.value = (((k - 273.15) * 9/5) + 32).toFixed(2);
+            } else {
+                celsiusInput.value = '';
+                fahrenheitInput.value = '';
+            }
+        };
+
+        // Event listeners for each input field
+        celsiusInput.addEventListener('input', (e) => {
+            convertFromCelsius(e.target.value);
+        });
+
+        fahrenheitInput.addEventListener('input', (e) => {
+            convertFromFahrenheit(e.target.value);
+        });
+
+        kelvinInput.addEventListener('input', (e) => {
+            convertFromKelvin(e.target.value);
+        });
+
+        // --- Currency Converter Logic ---
+        const cedisInput = document.getElementById('cedis');
+        const usdInput = document.getElementById('usd');
+        const poundsInput = document.getElementById('pounds');
+
+        // Hardcoded exchange rates based on a snapshot from September 2025
+        const ghsToUsdRate = 0.082988;
+        const ghsToGbpRate = 0.061927;
+
+        const convertFromCedis = () => {
+            const cedis = parseFloat(cedisInput.value);
+            if (!isNaN(cedis)) {
+                usdInput.value = (cedis * ghsToUsdRate).toFixed(2);
+                poundsInput.value = (cedis * ghsToGbpRate).toFixed(2);
+            } else {
+                usdInput.value = '';
+                poundsInput.value = '';
+            }
+        };
+
+        const convertFromUSD = () => {
+            const usd = parseFloat(usdInput.value);
+            if (!isNaN(usd)) {
+                cedisInput.value = (usd / ghsToUsdRate).toFixed(2);
+                poundsInput.value = (usd * (ghsToGbpRate / ghsToUsdRate)).toFixed(2);
+            } else {
+                cedisInput.value = '';
+                poundsInput.value = '';
+            }
+        };
+
+        const convertFromPounds = () => {
+            const pounds = parseFloat(poundsInput.value);
+            if (!isNaN(pounds)) {
+                cedisInput.value = (pounds / ghsToGbpRate).toFixed(2);
+                usdInput.value = (pounds * (ghsToUsdRate / ghsToGbpRate)).toFixed(2);
+            } else {
+                cedisInput.value = '';
+                usdInput.value = '';
+            }
+        };
+
+        cedisInput.addEventListener('input', convertFromCedis);
+        usdInput.addEventListener('input', convertFromUSD);
+        poundsInput.addEventListener('input', convertFromPounds);
+    </script>
+</body>
+</html>
